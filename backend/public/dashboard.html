@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="card">
+        <h1>Dashboard</h1>
+        <div style="display:flex;justify-content:space-between;align-items:center">
+            <div id="userInfo" class="muted">—</div>
+            <div>
+                <button id="logoutBtn" onclick="logout()" class="small">Logout</button>
+            </div>
+        </div>
+
+        <h3>Beli Token</h3>
+        <select id="tokenList"></select>
+        <button onclick="buy()">Beli</button>
+
+        <div id="adminPanel" class="admin-panel" style="display:none">
+            <h3>Admin Panel</h3>
+            <div>
+                <strong>Users</strong>
+                <table class="table" id="usersTable"></table>
+            </div>
+            <div style="margin-top:8px">
+                <strong>Transactions</strong>
+                <table class="table" id="txTable"></table>
+            </div>
+            <div style="margin-top:8px">
+                <h4>Top Up</h4>
+                <input id="topUserId" placeholder="User ID">
+                <input id="topAmount" placeholder="Amount">
+                <button onclick="adminTopUp()" class="small">Top Up</button>
+            </div>
+        </div>
+
+        <pre id="out"></pre>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

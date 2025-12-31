@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Token Listrik</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="card">
+        <h1>Token Listrik</h1>
+        <div class="grid">
+            <div>
+                <h3>Register</h3>
+                <input id="ruser" placeholder="Username">
+                <input id="rpass" type="password" placeholder="Password">
+                <div class="row">
+                    <input id="radmincode" placeholder="Admin code (optional)">
+                    <button onclick="register()" class="small">Go</button>
+                </div>
+            </div>
+
+            <hr>
+
+            <div>
+                <h3>Login</h3>
+                <input id="luser" placeholder="Username">
+                <input id="lpass" type="password" placeholder="Password">
+                <button onclick="login()">Login</button>
+            </div>
+        </div>
+
+        <p id="msg" class="muted"></p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
